@@ -22,7 +22,7 @@ pytest
 
 ## Philosophy
 
-Each day, we choose a language that makes that problem most interesting to solve:
+Each day, we (me with Claude Code) choose a language that makes that problem most interesting to solve:
 - Array manipulation → APL/J
 - Graph problems → Rust
 - Parsing → OCaml/F#
