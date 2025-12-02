@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Rust
+target/
+Cargo.lock
+*.rs.bk
+
+# OCaml
+_build/
+*.native
+*.byte
+*.cma
+*.cmx
+*.cmi
+*.cmo
+*.cmxa
+*.o
+*.a
+
+# Elixir
+_build/
+deps/
+*.ez
+*.beam
+erl_crash.dump
+
+# Zig
+zig-cache/
+zig-out/
+
+# Haskell
+.stack-work/
+*.hi
+*.o
+dist/
+dist-newstyle/
+
+# Java/Kotlin
+*.class
+*.jar
+build/
+.gradle/
+
+# C/C++
+*.o
+*.out
+*.exe
+a.out
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Inputs (don't commit puzzle inputs per AoC rules)
+inputs/*.txt
+!inputs/*_example.txt
