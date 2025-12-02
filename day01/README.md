@@ -24,10 +24,23 @@ Simulate a circular dial numbered 0-99 that responds to rotation instructions:
 
 ## Solution Approach
 
+### Part 1: End Position Counting
+
 1. **Parse:** Extract direction (L/R) and distance from each line
-2. **Simulate:** Apply modular arithmetic for each rotation
-3. **Track:** Count each time position lands on 0
+2. **Simulate:** Apply modular arithmetic for each rotation: `(position ± distance) % 100`
+3. **Track:** Count only when final position after each instruction lands on 0
 4. **Test:** Verify with example (should hit 0 three times)
+
+### Part 2: Full Rotation Counting
+
+The twist: count every time the pointer passes through 0 during a rotation, not just the end position.
+
+1. **Simulate click-by-click:** For each rotation, step through one click at a time
+2. **Count all zeros:** Increment counter whenever position equals 0
+3. **Same parsing:** No changes to input handling
+4. **Key insight:** A rotation of magnitude N can hit 0 multiple times if it wraps around
+
+Example: Starting at 98, rotating right 5 clicks hits 0 twice (at 99→0, then continuing to 0→1→2→3)
 
 ## Running
 
@@ -46,5 +59,5 @@ pytest test_solution.py -v
 
 ## Results
 
-- Part 1: _[Paste answer here after solving]_
-- Part 2: _[Paste answer here after solving]_
+- ⭐ Part 1: **1172**
+- ⭐ Part 2: **6932**
